@@ -1,4 +1,4 @@
-# migrate-calendar
+# The Events Calendar → Luma Migration
 
 Migration from The Events Calendar WordPress calendar to Luma.
 
